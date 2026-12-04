@@ -1,0 +1,1317 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>中国男gary直播_原创高清视频直播平台_创作者社区官方网站</title>
+<meta name="description" content="中国男gary直播官方网站——专注中文男主播原创高清直播与精品视频内容的品牌平台，深耕创作者社区与内容生态，为用户提供值得信赖的直播陪伴体验。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111827'/%3E%3Ccircle cx='32' cy='32' r='17' fill='none' stroke='%2338e2b0' stroke-width='4'/%3E%3Cpath d='M27 23 L45 32 L27 41 Z' fill='%2338e2b0'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#0d1117;
+  --bg-soft:#141b24;
+  --card:#171f2a;
+  --card-2:#1d2634;
+  --line:#26313f;
+  --ink:#e8eef5;
+  --ink-2:#a8b6c6;
+  --ink-3:#74839a;
+  --neon:#38e2b0;
+  --neon-2:#7af5c8;
+  --blue:#4b9dff;
+  --radius:16px;
+  --maxw:1180px;
+  --stick:96px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:var(--stick)}
+body{
+  background:radial-gradient(1200px 600px at 85% -10%,rgba(56,226,176,.14),transparent 60%),
+             radial-gradient(900px 500px at -5% 20%,rgba(75,157,255,.12),transparent 55%),
+             var(--bg);
+  color:var(--ink);
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 22px}
+.kw{color:var(--neon-2);font-weight:700}
+
+/* ===== S1 公告条 + 页头 吸顶 ===== */
+.stickbar{position:sticky;top:0;z-index:80}
+.notice{
+  background:linear-gradient(90deg,#12352c,#0f2a3d 60%,#12352c);
+  border-bottom:1px solid rgba(56,226,176,.28);
+  font-size:13.5px;color:#cfeee2;
+}
+.notice .wrap{display:flex;align-items:center;gap:10px;min-height:38px;overflow:hidden}
+.notice-badge{
+  flex:0 0 auto;background:var(--neon);color:#07231b;font-weight:800;
+  font-size:11.5px;padding:2px 8px;border-radius:6px;letter-spacing:.5px;
+}
+.notice-track{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.notice-track b{color:#fff}
+.notice-dots{display:flex;gap:6px;flex:0 0 auto}
+.notice-dots i{width:6px;height:6px;border-radius:50%;background:rgba(207,238,226,.35)}
+.notice-dots i.on{background:var(--neon)}
+
+header.site{
+  background:rgba(13,17,23,.92);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header-in{display:flex;align-items:center;gap:18px;min-height:58px}
+.logo{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(140deg,#38e2b0,#4b9dff);
+  display:grid;place-items:center;color:#06131a;font-weight:900;font-size:15px;
+  box-shadow:0 6px 18px rgba(56,226,176,.25);
+}
+.logo-txt{font-size:17px;font-weight:800;letter-spacing:.5px;white-space:nowrap}
+.logo-txt small{display:block;font-size:10.5px;font-weight:500;color:var(--ink-3);letter-spacing:2px;line-height:1}
+nav.main{flex:1;min-width:0}
+nav.main ul{display:flex;gap:4px;list-style:none;flex-wrap:wrap}
+nav.main a{
+  display:inline-block;padding:6px 11px;border-radius:8px;font-size:14px;color:var(--ink-2);
+  transition:.2s;
+}
+nav.main a:hover{color:var(--neon-2);background:rgba(56,226,176,.09)}
+.search-box{position:relative;flex:0 0 auto}
+.search-box input{
+  width:196px;background:var(--card);border:1px solid var(--line);color:var(--ink);
+  border-radius:999px;padding:8px 36px 8px 14px;font-size:13.5px;outline:none;transition:.25s;
+}
+.search-box input:focus{border-color:var(--neon);width:238px;box-shadow:0 0 0 3px rgba(56,226,176,.12)}
+.search-box .sicon{
+  position:absolute;right:12px;top:50%;transform:translateY(-50%);
+  color:var(--ink-3);font-size:14px;pointer-events:none;
+}
+.search-tip{
+  position:absolute;left:0;right:0;top:calc(100% + 8px);
+  background:var(--card-2);border:1px solid var(--line);border-radius:12px;
+  padding:8px 12px;font-size:12.5px;color:var(--ink-2);display:none;
+  box-shadow:0 18px 40px rgba(0,0,0,.45);z-index:60;
+}
+.search-tip.on{display:block}
+.search-tip em{color:var(--neon-2);font-style:normal;font-weight:700}
+.burger{display:none;width:38px;height:38px;border-radius:9px;border:1px solid var(--line);align-items:center;justify-content:center;background:var(--card)}
+.burger span{display:block;width:16px;height:2px;background:var(--ink);position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:16px;height:2px;background:var(--ink)}
+.burger span::before{top:-5px}.burger span::after{top:5px}
+.mobile-nav{display:none;border-top:1px solid var(--line);background:var(--bg-soft)}
+.mobile-nav.open{display:block}
+.mobile-nav ul{list-style:none;padding:10px 22px 16px}
+.mobile-nav li a{display:block;padding:9px 4px;font-size:14.5px;color:var(--ink-2);border-bottom:1px dashed rgba(38,49,63,.9)}
+.mobile-nav li a:hover{color:var(--neon-2)}
+
+/* ===== 通用区块 ===== */
+section.blk{padding:62px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:28px}
+.sec-head h2{font-size:clamp(21px,2.6vw,29px);letter-spacing:.4px;line-height:1.35}
+.sec-head .sub{color:var(--ink-3);font-size:13.5px;margin-top:6px}
+.sec-tag{
+  display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:700;
+  color:var(--neon);letter-spacing:1.6px;text-transform:uppercase;margin-bottom:10px;
+}
+.sec-tag::before{content:"";width:20px;height:2px;background:var(--neon)}
+.link-more{font-size:13.5px;color:var(--neon-2);border-bottom:1px solid rgba(56,226,176,.35);padding-bottom:2px}
+.link-more:hover{color:#fff;border-color:#fff}
+
+/* ===== S2 首屏 左文右图 + 数据条 ===== */
+.hero{padding:56px 0 40px;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:1.5px;
+  color:var(--neon-2);background:rgba(56,226,176,.09);border:1px solid rgba(56,226,176,.26);
+  padding:5px 13px;border-radius:999px;margin-bottom:18px;
+}
+h1{font-size:clamp(30px,4.4vw,50px);line-height:1.16;letter-spacing:.5px;font-weight:900}
+h1 .hl{
+  background:linear-gradient(96deg,#38e2b0,#7af5c8 45%,#4b9dff);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero-lead{margin-top:18px;color:var(--ink-2);font-size:15.5px;max-width:36em}
+.hero-intro{
+  margin-top:16px;font-size:14px;color:var(--ink-3);border-left:3px solid rgba(56,226,176,.45);
+  padding-left:14px;line-height:1.85;
+}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:11px;
+  font-size:14px;font-weight:700;transition:.22s;border:1px solid transparent;
+}
+.btn-main{background:linear-gradient(135deg,#38e2b0,#25b98f);color:#052018;box-shadow:0 10px 26px rgba(56,226,176,.28)}
+.btn-main:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(56,226,176,.4)}
+.btn-ghost{border-color:var(--line);color:var(--ink);background:var(--card)}
+.btn-ghost:hover{border-color:var(--neon);color:var(--neon-2)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:34px}
+.stat{
+  background:linear-gradient(160deg,var(--card),rgba(23,31,42,.4));
+  border:1px solid var(--line);border-radius:13px;padding:15px 14px;transition:.25s;
+}
+.stat:hover{border-color:rgba(56,226,176,.5);transform:translateY(-3px)}
+.stat b{display:block;font-size:23px;color:var(--neon-2);letter-spacing:.5px;line-height:1.2}
+.stat span{font-size:12px;color:var(--ink-3)}
+.hero-visual{position:relative}
+.hero-art{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(56,226,176,.22);
+  box-shadow:0 30px 70px rgba(0,0,0,.6);
+  aspect-ratio:16/13;
+}
+.hero-art img{width:100%;height:100%;object-fit:cover}
+.live-chip{
+  position:absolute;top:16px;left:16px;z-index:3;
+  background:rgba(9,14,20,.72);backdrop-filter:blur(6px);
+  border:1px solid rgba(255,80,80,.5);border-radius:999px;
+  padding:5px 12px;font-size:12px;font-weight:700;color:#ff8f8f;display:flex;align-items:center;gap:7px;
+}
+.live-chip i{width:7px;height:7px;border-radius:50%;background:#ff5252;box-shadow:0 0 0 0 rgba(255,82,82,.7);animation:pulse 1.6s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,82,82,.6)}70%{box-shadow:0 0 0 9px rgba(255,82,82,0)}100%{box-shadow:0 0 0 0 rgba(255,82,82,0)}}
+.hero-float{
+  position:absolute;bottom:-18px;right:-8px;width:min(270px,72%);
+  background:rgba(20,27,36,.94);backdrop-filter:blur(10px);
+  border:1px solid rgba(56,226,176,.3);border-radius:16px;padding:14px 16px;
+  box-shadow:0 20px 44px rgba(0,0,0,.55);
+}
+.hero-float .t{font-size:12.5px;color:var(--ink-3);margin-bottom:4px}
+.hero-float .n{font-size:14.5px;font-weight:700;line-height:1.45}
+.hero-float .m{display:flex;gap:12px;margin-top:9px;font-size:11.5px;color:var(--neon-2)}
+
+/* ===== 视频焦点区 ===== */
+.focus-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:26px;align-items:start}
+.focus-main{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:.26s;
+}
+.focus-main:hover{border-color:rgba(56,226,176,.5);transform:translateY(-4px);box-shadow:0 22px 50px rgba(0,0,0,.5)}
+.focus-cover{position:relative;aspect-ratio:16/9;overflow:hidden}
+.focus-cover img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.focus-main:hover .focus-cover img{transform:scale(1.05)}
+.focus-cover .play{
+  position:absolute;inset:0;display:grid;place-items:center;
+  background:linear-gradient(180deg,transparent 40%,rgba(5,10,15,.62));
+}
+.focus-cover .play span{
+  width:54px;height:54px;border-radius:50%;background:rgba(56,226,176,.92);
+  display:grid;place-items:center;box-shadow:0 8px 26px rgba(56,226,176,.4);
+}
+.focus-cover .play span::after{content:"";display:block;margin-left:3px;border-style:solid;border-width:9px 0 9px 15px;border-color:transparent transparent transparent #062019}
+.focus-body{padding:20px 22px 22px}
+.focus-body h3{font-size:19px;line-height:1.5;margin-bottom:9px}
+.focus-body p{font-size:13.8px;color:var(--ink-2);margin-bottom:14px}
+.tags{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:13px}
+.tag{font-size:11.5px;color:var(--neon-2);background:rgba(56,226,176,.1);border:1px solid rgba(56,226,176,.22);border-radius:6px;padding:2px 9px}
+.tag.alt{color:var(--blue);background:rgba(75,157,255,.1);border-color:rgba(75,157,255,.26)}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:12.5px;color:var(--ink-3)}
+.meta-row .who{display:flex;align-items:center;gap:8px}
+.dot-av{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:800;color:#062019}
+.acts{display:flex;gap:6px;flex-wrap:wrap}
+.act{
+  display:inline-flex;align-items:center;gap:5px;font-size:12.5px;color:var(--ink-2);
+  border:1px solid var(--line);border-radius:8px;padding:4px 10px;background:rgba(255,255,255,.02);transition:.2s;
+}
+.act:hover{border-color:var(--neon);color:var(--neon-2)}
+.act.on{color:var(--neon);border-color:var(--neon);background:rgba(56,226,176,.1)}
+.list-col{display:flex;flex-direction:column;gap:14px}
+.vitem{
+  display:grid;grid-template-columns:118px minmax(0,1fr);gap:14px;
+  background:var(--card);border:1px solid var(--line);border-radius:13px;padding:12px;
+  transition:.24s;
+}
+.vitem:hover{border-color:rgba(56,226,176,.42);transform:translateX(3px)}
+.vitem .thumb{aspect-ratio:16/10;border-radius:9px;overflow:hidden;background:var(--card-2)}
+.vitem .thumb img{width:100%;height:100%;object-fit:cover}
+.vitem h4{font-size:14.5px;line-height:1.5;margin-bottom:5px}
+.vitem p{font-size:12.5px;color:var(--ink-3);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.vitem .mini{display:flex;gap:10px;font-size:11.5px;color:var(--ink-3);margin-top:7px}
+
+/* ===== S3 关键词解析 ===== */
+.insight{background:linear-gradient(180deg,rgba(23,31,42,.62),rgba(13,17,23,0))}
+.insight-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px}
+.panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px;
+}
+.panel h3{font-size:16.5px;margin-bottom:10px;color:var(--neon-2);display:flex;align-items:center;gap:9px}
+.panel h3::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--neon)}
+.panel p{font-size:14px;color:var(--ink-2);margin-bottom:11px}
+.panel p:last-child{margin-bottom:0}
+.kw-list{list-style:none;display:grid;gap:10px;margin-top:6px}
+.kw-list li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:11px;font-size:13.5px;color:var(--ink-2);align-items:start}
+.kw-list li b{color:var(--ink);font-size:13px;background:rgba(75,157,255,.12);border:1px solid rgba(75,157,255,.25);border-radius:6px;padding:1px 8px;white-space:nowrap;font-weight:600}
+
+/* ===== 专题 ===== */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.topic{
+  background:linear-gradient(165deg,var(--card-2),var(--card));
+  border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:flex;flex-direction:column;
+  transition:.26s;position:relative;overflow:hidden;
+}
+.topic::after{
+  content:"";position:absolute;right:-40px;top:-40px;width:120px;height:120px;border-radius:50%;
+  background:radial-gradient(circle,rgba(56,226,176,.16),transparent 70%);
+}
+.topic:hover{transform:translateY(-4px);border-color:rgba(56,226,176,.45)}
+.topic .status{font-size:11px;color:#062019;background:var(--neon);border-radius:999px;padding:2px 10px;align-self:flex-start;font-weight:700;margin-bottom:10px}
+.topic .status.wait{background:#3d4c60;color:#cfdce9}
+.topic h3{font-size:16px;margin-bottom:8px;line-height:1.5}
+.topic p{font-size:13px;color:var(--ink-3);margin-bottom:14px}
+.topic ul{list-style:none;display:grid;gap:8px;margin-top:auto}
+.topic ul li{font-size:12.5px;color:var(--ink-2);padding-left:16px;position:relative}
+.topic ul li::before{content:"";position:absolute;left:0;top:9px;width:6px;height:1px;background:var(--neon)}
+.topic .topic-img{aspect-ratio:16/9;border-radius:10px;overflow:hidden;margin-bottom:13px}
+.topic .topic-img img{width:100%;height:100%;object-fit:cover}
+
+/* ===== 作者矩阵：双列简介 ===== */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.author{
+  display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;
+  transition:.26s;cursor:pointer;
+}
+.author:hover{border-color:rgba(56,226,176,.5);transform:translateY(-3px);box-shadow:0 18px 40px rgba(0,0,0,.4)}
+.av{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-size:20px;font-weight:900;color:#062019}
+.author h3{font-size:15.5px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.author h3 em{font-size:10.5px;font-style:normal;font-weight:600;color:var(--blue);border:1px solid rgba(75,157,255,.35);border-radius:5px;padding:1px 6px}
+.author .field{font-size:12px;color:var(--neon-2);margin:3px 0 7px}
+.author p{font-size:13px;color:var(--ink-3);line-height:1.7}
+.author .nums{display:flex;gap:14px;margin-top:9px;font-size:12px;color:var(--ink-2)}
+.author .nums b{color:var(--ink);font-weight:700}
+
+/* ===== 评论 双列短评 ===== */
+.cmt-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.cmt{
+  background:var(--card);border:1px solid var(--line);border-radius:13px;padding:16px 18px;
+  transition:.22s;
+}
+.cmt:hover{border-color:rgba(56,226,176,.38)}
+.cmt-top{display:flex;align-items:center;gap:10px;margin-bottom:9px}
+.cmt-top .nm{font-size:13.5px;font-weight:700}
+.cmt-top .tm{font-size:11.5px;color:var(--ink-3);margin-left:auto}
+.cmt p{font-size:13.3px;color:var(--ink-2)}
+.cmt .stars{color:#ffc857;font-size:12px;letter-spacing:1px;margin-top:8px}
+
+/* ===== 时间线（品牌故事） ===== */
+.timeline{position:relative;padding-left:26px}
+.timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--neon),rgba(56,226,176,.05))}
+.tl-item{position:relative;padding-bottom:26px}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{content:"";position:absolute;left:-25px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--bg);border:2px solid var(--neon)}
+.tl-item .yr{font-size:12px;color:var(--neon-2);font-weight:800;letter-spacing:1px}
+.tl-item h3{font-size:15.5px;margin:3px 0 6px}
+.tl-item p{font-size:13.5px;color:var(--ink-3)}
+
+/* ===== 动态 & 合作 ===== */
+.two-col{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:26px;align-items:start}
+.news{list-style:none;display:grid;gap:2px}
+.news li{border-bottom:1px dashed rgba(38,49,63,.95);padding:13px 0;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:13px;align-items:center}
+.news li:last-child{border-bottom:none}
+.news .date{font-size:12px;color:var(--ink-3);white-space:nowrap}
+.news a{font-size:14px;color:var(--ink-2);transition:.2s}
+.news a:hover{color:var(--neon-2)}
+.partners{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.partner{
+  border:1px solid var(--line);border-radius:12px;padding:15px 14px;background:var(--card);
+  display:flex;align-items:center;gap:11px;transition:.22s;
+}
+.partner:hover{border-color:rgba(56,226,176,.45);background:var(--card-2)}
+.partner .pico{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;font-size:13px;font-weight:900;flex:0 0 auto;color:#062019}
+.partner .pn{font-size:13px;font-weight:700;line-height:1.35}
+.partner .pd{font-size:11.5px;color:var(--ink-3)}
+
+/* ===== FAQ ===== */
+.faq-wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+details.faq{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0 18px;transition:.2s;
+}
+details.faq[open]{border-color:rgba(56,226,176,.45);background:var(--card-2)}
+details.faq summary{
+  list-style:none;cursor:pointer;padding:15px 0;font-size:14px;font-weight:600;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;color:var(--ink);
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";font-size:18px;color:var(--neon);transition:.2s;line-height:1}
+details.faq[open] summary::after{transform:rotate(45deg)}
+details.faq p{font-size:13.3px;color:var(--ink-3);padding:0 0 15px;line-height:1.8}
+
+/* ===== 投稿 CTA ===== */
+.cta{
+  background:linear-gradient(120deg,#12352c,#102c45);
+  border:1px solid rgba(56,226,176,.3);border-radius:20px;padding:38px 34px;
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:22px;align-items:center;
+}
+.cta h2{font-size:clamp(20px,2.6vw,27px);margin-bottom:8px}
+.cta p{font-size:14px;color:var(--ink-2);max-width:44em}
+.cta .btn-col{display:flex;gap:12px;flex-wrap:wrap}
+
+/* ===== 页脚 ===== */
+footer.site{
+  border-top:1px solid var(--line);background:#0a0e14;padding:48px 0 26px;margin-top:20px;
+}
+.foot-grid{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,1fr));gap:30px}
+.foot-brand p{font-size:13px;color:var(--ink-3);margin-top:12px;max-width:32em}
+.foot-brand .soc{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.foot-brand .soc span{font-size:11.5px;color:var(--ink-2);border:1px solid var(--line);border-radius:999px;padding:3px 11px}
+.foot-col h4{font-size:13.5px;margin-bottom:12px;color:var(--ink)}
+.foot-col ul{list-style:none;display:grid;gap:8px}
+.foot-col a{font-size:12.8px;color:var(--ink-3)}
+.foot-col a:hover{color:var(--neon-2)}
+.foot-bottom{
+  margin-top:34px;padding-top:18px;border-top:1px solid var(--line);
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--ink-3);
+}
+
+/* ===== 回到顶部 & Toast & 弹窗 ===== */
+#toTop{
+  position:fixed;right:20px;bottom:26px;width:44px;height:44px;border-radius:12px;z-index:70;
+  background:var(--card-2);border:1px solid var(--line);color:var(--neon-2);
+  display:grid;place-items:center;font-size:17px;opacity:0;pointer-events:none;transition:.28s;
+  box-shadow:0 12px 30px rgba(0,0,0,.5);
+}
+#toTop.on{opacity:1;pointer-events:auto}
+#toTop:hover{border-color:var(--neon);transform:translateY(-3px)}
+
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);z-index:120;
+  background:rgba(20,30,40,.97);border:1px solid rgba(56,226,176,.45);color:var(--neon-2);
+  font-size:13px;padding:10px 20px;border-radius:999px;opacity:0;pointer-events:none;transition:.28s;
+  box-shadow:0 16px 40px rgba(0,0,0,.55);
+}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+
+.modal-mask{
+  position:fixed;inset:0;background:rgba(5,9,14,.74);backdrop-filter:blur(6px);
+  z-index:110;display:none;align-items:center;justify-content:center;padding:22px;
+}
+.modal-mask.on{display:flex}
+.modal{
+  background:var(--card);border:1px solid rgba(56,226,176,.3);border-radius:18px;
+  padding:26px;max-width:460px;width:100%;box-shadow:0 30px 70px rgba(0,0,0,.7);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{font-size:17px;margin-bottom:14px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.modal h3 button{color:var(--ink-3);font-size:19px;line-height:1}
+.modal h3 button:hover{color:var(--neon)}
+.modal label{display:block;font-size:12.5px;color:var(--ink-2);margin:12px 0 6px}
+.modal input,.modal textarea,.modal select{
+  width:100%;background:var(--bg-soft);border:1px solid var(--line);border-radius:9px;
+  color:var(--ink);padding:9px 12px;font-size:13.5px;outline:none;font-family:inherit;
+}
+.modal input:focus,.modal textarea:focus,.modal select:focus{border-color:var(--neon)}
+.modal textarea{min-height:92px;resize:vertical}
+.modal .submit{width:100%;margin-top:18px;justify-content:center}
+.share-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:6px}
+.share-row button{
+  border:1px solid var(--line);border-radius:10px;padding:11px;font-size:13.5px;color:var(--ink-2);
+  background:var(--card-2);transition:.2s;
+}
+.share-row button:hover{border-color:var(--neon);color:var(--neon-2)}
+
+@media (max-width:980px){
+  nav.main{display:none}
+  .burger{display:flex}
+  .search-box input{width:150px}
+  .search-box input:focus{width:176px}
+  .hero-grid,.focus-grid,.insight-grid,.two-col{grid-template-columns:minmax(0,1fr)}
+  .topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cta{grid-template-columns:minmax(0,1fr)}
+  .hero-visual{margin-top:10px}
+  .hero-float{position:static;width:100%;margin-top:14px}
+}
+@media (max-width:640px){
+  :root{--stick:92px}
+  .notice .wrap{flex-wrap:nowrap}
+  .hero{padding-top:34px}
+  section.blk{padding:44px 0}
+  .author-grid,.cmt-grid,.faq-wrap,.topic-grid,.partners{grid-template-columns:minmax(0,1fr)}
+  .hero-stats{grid-template-columns:minmax(0,1fr)}
+  .foot-grid{grid-template-columns:minmax(0,1fr)}
+  .vitem{grid-template-columns:96px minmax(0,1fr)}
+  .author{grid-template-columns:52px minmax(0,1fr)}
+  .av{width:52px;height:52px;font-size:17px}
+  .search-box{display:none}
+  .header-in{gap:10px}
+  h1{font-size:clamp(27px,8vw,36px)}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- S1 公告条 + 页头（吸顶） -->
+<div class="stickbar">
+  <div class="notice">
+    <div class="wrap">
+      <span class="notice-badge">官方发布</span>
+      <div class="notice-track" id="noticeTrack">
+        <b>12月新企划上线</b>：「城市夜跑者」系列直播 12 月 3 日起每周四 21:00 开播 · 创作者冬季挑战赛报名通道开启 · 新增 4K 高清回放下载功能
+      </div>
+      <div class="notice-dots"><i class="on"></i><i></i><i></i></div>
+    </div>
+  </div>
+  <header class="site">
+    <div class="wrap header-in">
+      <a class="logo" href="#top" aria-label="中国男gary直播官方网站首页">
+        <span class="logo-mark">G</span>
+        <span class="logo-txt">Gary直播<small>GUANFANG · LIVE</small></span>
+      </a>
+      <nav class="main" aria-label="主导航">
+        <ul>
+          <li><a href="#videos">精品内容</a></li>
+          <li><a href="#insight">品牌解析</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#authors">创作者</a></li>
+          <li><a href="#reviews">用户口碑</a></li>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+        </ul>
+      </nav>
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索主播 / 专题 / 攻略" aria-label="站内搜索">
+        <span class="sicon">⌕</span>
+        <div class="search-tip" id="searchTip"></div>
+      </div>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false"><span></span></button>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <ul>
+        <li><a href="#videos">精品内容</a></li>
+        <li><a href="#insight">品牌解析</a></li>
+        <li><a href="#topics">专题企划</a></li>
+        <li><a href="#authors">创作者</a></li>
+        <li><a href="#reviews">用户口碑</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#faq">帮助中心</a></li>
+      </ul>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- S2 品牌首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">官方网站 · 原创高清直播品牌</span>
+        <h1><span class="hl">中国男gary直播</span><br>把真实的生活现场，播给懂的人看</h1>
+        <p class="hero-lead">
+          作为深耕中文男性创作者直播领域的品牌平台，我们以原创、高清、专业为底色，
+          持续搭建一个有温度的内容生态：让每一位创作者被看见，让每一位观众被认真陪伴。
+        </p>
+        <p class="hero-intro">
+          Gary直播官方网站是集直播、精品回放、专题企划与创作者社区于一体的视频品牌平台。
+          企业自 2019 年持续运营至今，坚持以用户至上与匠心品质打磨每一场直播，
+          累计服务超过 286 万注册用户，签约与合作的原创创作者逾 1200 位，
+          覆盖城市探索、生活方式、兴趣同好、创作幕后等多元垂直领域，是众多用户首选的直播陪伴平台。
+        </p>
+        <div class="hero-btns">
+          <a class="btn btn-main" href="#videos">进入精品内容</a>
+          <a class="btn btn-ghost" href="#authors">认识创作者</a>
+          <button class="btn btn-ghost" data-open="submitModal">投稿 / 报名挑战赛</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b data-count="286">0</b><span>注册用户（万）</span></div>
+          <div class="stat"><b data-count="1200">0</b><span>合作原创创作者</span></div>
+          <div class="stat"><b data-count="98">0</b><span>用户口碑好评率 %</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="live-chip"><i></i>正在直播 · 夜跑城市线</div>
+        <div class="hero-art">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 650'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%230b1a2a'/%3E%3Cstop offset='0.55' stop-color='%23122c40'/%3E%3Cstop offset='1' stop-color='%230d1117'/%3E%3C/linearGradient%3E%3ClinearGradient id='neon' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2338e2b0'/%3E%3Cstop offset='1' stop-color='%234b9dff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='650' fill='url(%23sky)'/%3E%3Ccircle cx='640' cy='120' r='62' fill='%2338e2b0' opacity='0.16'/%3E%3Ccircle cx='640' cy='120' r='34' fill='%237af5c8' opacity='0.5'/%3E%3Cg opacity='0.35'%3E%3Crect x='40' y='300' width='70' height='230' fill='%23182936'/%3E%3Crect x='124' y='250' width='58' height='280' fill='%231a2c3b'/%3E%3Crect x='196' y='330' width='80' height='200' fill='%23162a39'/%3E%3Crect x='560' y='290' width='72' height='240' fill='%231a2c3b'/%3E%3Crect x='646' y='340' width='90' height='190' fill='%23182936'/%3E%3C/g%3E%3Cg opacity='0.85'%3E%3Crect x='56' y='322' width='10' height='10' fill='%2338e2b0' opacity='0.7'/%3E%3Crect x='80' y='352' width='10' height='10' fill='%237af5c8' opacity='0.5'/%3E%3Crect x='142' y='278' width='10' height='10' fill='%234b9dff' opacity='0.7'/%3E%3Crect x='216' y='356' width='10' height='10' fill='%2338e2b0' opacity='0.55'/%3E%3Crect x='582' y='320' width='10' height='10' fill='%237af5c8' opacity='0.6'/%3E%3Crect x='668' y='366' width='10' height='10' fill='%234b9dff' opacity='0.6'/%3E%3C/g%3E%3Cg%3E%3Crect x='0' y='530' width='800' height='120' fill='%23080c11'/%3E%3Cpath d='M0 530 Q200 505 400 530 T800 530 L800 545 L0 545 Z' fill='url(%23neon)' opacity='0.35'/%3E%3C/g%3E%3Cg%3E%3Ccircle cx='400' cy='430' r='40' fill='%23132433' stroke='url(%23neon)' stroke-width='3'/%3E%3Cpath d='M400 390 v-26 M400 470 v26 M360 430 h-26 M440 430 h26' stroke='%2338e2b0' stroke-width='3' stroke-linecap='round'/%3E%3C/g%3E%3Cg opacity='0.9'%3E%3Crect x='300' y='560' width='200' height='46' rx='12' fill='%23172029' stroke='%2338e2b0' stroke-width='1.5'/%3E%3Ctext x='400' y='589' font-family='sans-serif' font-size='19' font-weight='bold' fill='%2338e2b0' text-anchor='middle'%3EGARY LIVE%3C/text%3E%3C/g%3E%3C/svg%3E"
+               width="800" height="650" alt="中国男gary直播品牌首屏主视觉：夜色城市与直播信号标识">
+        </div>
+        <div class="hero-float">
+          <div class="t">今晚直播预告</div>
+          <div class="n">《下班后的 100 种活法》第 27 期：深夜面馆与三个男生的对话</div>
+          <div class="m"><span>21:00 开播</span><span>4K 高清</span><span>支持回放</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 精品内容：一幅重点大图 + 文字列表 -->
+  <section class="blk" id="videos">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="sec-tag">Featured Live</div>
+          <h2>精品内容 · 中国男gary直播本周焦点</h2>
+          <div class="sub">原创高清直播与回放精选，每一场都值得完整看完</div>
+        </div>
+        <a class="link-more" href="#topics">查看全部专题 →</a>
+      </div>
+
+      <div class="focus-grid">
+        <article class="focus-main">
+          <div class="focus-cover">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Cdefs%3E%3ClinearGradient id='a' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23233b33'/%3E%3Cstop offset='1' stop-color='%230f1b28'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='450' fill='url(%23a)'/%3E%3Cg stroke='%2338e2b0' stroke-width='2' fill='none' opacity='0.55'%3E%3Cpath d='M0 330 Q130 250 260 320 T520 300 T800 340'/%3E%3Cpath d='M0 370 Q150 295 300 355 T560 335 T800 375'/%3E%3C/g%3E%3Cg%3E%3Ccircle cx='230' cy='180' r='46' fill='%23182a3a' stroke='%2338e2b0' stroke-width='3'/%3E%3Ccircle cx='230' cy='166' r='16' fill='%237af5c8' opacity='0.8'/%3E%3Cpath d='M204 214 q26 -22 52 0' fill='%237af5c8' opacity='0.8'/%3E%3C/g%3E%3Cg fill='%23a8b6c6' opacity='0.55'%3E%3Crect x='420' y='140' width='250' height='9' rx='4'/%3E%3Crect x='420' y='165' width='190' height='9' rx='4'/%3E%3Crect x='420' y='190' width='220' height='9' rx='4'/%3E%3C/g%3E%3Cg%3E%3Crect x='420' y='232' width='108' height='30' rx='15' fill='%2338e2b0' opacity='0.9'/%3E%3Ctext x='474' y='253' font-family='sans-serif' font-size='14' font-weight='bold' fill='%23062019' text-anchor='middle'%3E4K 高清%3C/text%3E%3C/g%3E%3Crect x='0' y='408' width='800' height='42' fill='%23080c11' opacity='0.7'/%3E%3C/svg%3E"
+                 width="800" height="450" alt="重点直播封面：城市夜跑者与创作者对话场景">
+            <div class="play"><span></span></div>
+          </div>
+          <div class="focus-body">
+            <div class="tags"><span class="tag">城市探索</span><span class="tag alt">人物访谈</span><span class="tag">4K 高清</span></div>
+            <h3>「城市夜跑者」第 12 期：跑完 10 公里，我们聊了聊三十岁的体面</h3>
+            <p>Gary 与三位素人跑者从江边出发，一路跑到老城区夜市。本期没有脚本，只有喘息、路灯和三个男人关于工作、房租与坚持的真实对话，被观众称为年度最治愈的一场直播。</p>
+            <div class="meta-row">
+              <div class="who">
+                <span class="dot-av" style="background:linear-gradient(135deg,#38e2b0,#4b9dff)">G</span>
+                <span>Gary 官方直播间</span>
+              </div>
+              <div class="acts">
+                <button class="act" data-like="1">♡ 点赞 <b>1.2万</b></button>
+                <button class="act" data-fav="1">☆ 收藏</button>
+                <button class="act" data-share="1">⤴ 分享</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <div class="list-col">
+          <article class="vitem">
+            <div class="thumb"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 200'%3E%3Crect width='320' height='200' fill='%231b2f2a'/%3E%3Crect x='26' y='120' width='44' height='60' fill='%232f5c4c'/%3E%3Crect x='86' y='96' width='38' height='84' fill='%233a6f5c'/%3E%3Crect x='140' y='132' width='52' height='48' fill='%23294f43'/%3E%3Ccircle cx='252' cy='72' r='28' fill='%237af5c8' opacity='0.65'/%3E%3Cpath d='M0 180 H320' stroke='%2338e2b0' stroke-width='2' opacity='0.5'/%3E%3C/svg%3E"
+                 width="320" height="200" alt="创作者居家收纳直播封面：绿色系房间整理">
+            </div>
+            <div>
+              <h4><a href="#videos">一个人住的第 5 年：男生视角的极简收纳全流程</a></h4>
+              <p>把 42 平出租屋拆成 4 个功能区，实拍 7 天改造过程。</p>
+              <div class="mini"><span>阿澈</span><span>8.6万播放</span><span>家居收纳</span></div>
+            </div>
+          </article>
+          <article class="vitem">
+            <div class="thumb"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 200'%3E%3Crect width='320' height='200' fill='%230f1e2e'/%3E%3Ccircle cx='90' cy='70' r='34' fill='%234b9dff' opacity='0.45'/%3E%3Ccircle cx='150' cy='70' r='34' fill='%2338e2b0' opacity='0.35'/%3E%3Crect x='40' y='130' width='240' height='8' rx='4' fill='%23a8b6c6' opacity='0.35'/%3E%3Crect x='40' y='152' width='160' height='8' rx='4' fill='%23a8b6c6' opacity='0.22'/%3E%3C/svg%3E"
+                 width="320" height="200" alt="播客对谈直播封面：蓝色圆形声波构图">
+            </div>
+            <div>
+              <h4><a href="#videos">深夜电台：三个男生聊「不敢说的疲惫」</a></h4>
+              <p>不打灯、不剪辑，只开一盏台灯的 90 分钟连麦。</p>
+              <div class="mini"><span>Gary</span><span>12.4万播放</span><span>情感故事</span></div>
+            </div>
+          </article>
+          <article class="vitem">
+            <div class="thumb"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 200'%3E%3Crect width='320' height='200' fill='%232b2318'/%3E%3Crect x='30' y='110' width='90' height='60' rx='8' fill='%235a4632'/%3E%3Ccircle cx='230' cy='80' r='40' fill='%23ffb86b' opacity='0.6'/%3E%3Crect x='150' y='140' width='140' height='8' rx='4' fill='%23ffe0b0' opacity='0.4'/%3E%3C/svg%3E"
+                 width="320" height="200" alt="深夜食堂直播封面：暖橙色灶台与汤锅">
+            </div>
+            <div>
+              <h4><a href="#videos">下班后煮一碗面：男人厨房的十分钟治愈</a></h4>
+              <p>从买菜到出锅，全程一镜到底，评论区集体饿了。</p>
+              <div class="mini"><span>老周厨房</span><span>9.1万播放</span><span>美食烹饪</span></div>
+            </div>
+          </article>
+          <article class="vitem">
+            <div class="thumb"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 200'%3E%3Crect width='320' height='200' fill='%23141b2c'/%3E%3Crect x='60' y='40' width='200' height='120' rx='10' fill='%23223549' stroke='%2338e2b0' stroke-width='2'/%3E%3Crect x='80' y='62' width='90' height='8' rx='4' fill='%237af5c8' opacity='0.7'/%3E%3Crect x='80' y='84' width='140' height='8' rx='4' fill='%23a8b6c6' opacity='0.35'/%3E%3Crect x='80' y='106' width='110' height='8' rx='4' fill='%23a8b6c6' opacity='0.25'/%3E%3C/svg%3E"
+                 width="320" height="200" alt="剪辑教程直播封面：深色界面与时间线">
+            </div>
+            <div>
+              <h4><a href="#videos">手机也能剪出电影感：男创作者低成本剪辑攻略</a></h4>
+              <p>三步调色 + 两个转场，零基础也能复刻的实操课。</p>
+              <div class="mini"><span>剪片的小陈</span><span>6.8万播放</span><span>教程干货</span></div>
+            </div>
+          </article>
+          <article class="vitem">
+            <div class="thumb"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 200'%3E%3Crect width='320' height='200' fill='%231a2333'/%3E%3Cpath d='M0 150 L80 96 L160 138 L240 84 L320 130 V200 H0 Z' fill='%232a3d54'/%3E%3Ccircle cx='262' cy='52' r='20' fill='%237af5c8' opacity='0.7'/%3E%3C/svg%3E"
+                 width="320" height="200" alt="户外徒步直播封面：山脊线条与远山">
+            </div>
+            <div>
+              <h4><a href="#videos">周末山野计划：背着 12 公斤走完 18 公里</a></h4>
+              <p>装备清单、路线复盘与体力分配，全部公开。</p>
+              <div class="mini"><span>山野阿朗</span><span>5.4万播放</span><span>户外活动</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S4 品牌解析（关键词解析） -->
+  <section class="blk insight" id="insight">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="sec-tag">Brand Insight</div>
+          <h2>品牌解析 · 什么是「中国男gary直播」</h2>
+          <div class="sub">从行业观察与品牌理念两个角度，读懂这个平台的内容生态</div>
+        </div>
+      </div>
+      <div class="insight-grid">
+        <div class="panel">
+          <h3>一个以男性视角为核心的直播品牌，如何定义自己</h3>
+          <p>「中国男gary直播」并不是一个人的直播账号，而是一个以中文男性创作者为主体的视频品牌平台。它的名字来自品牌创始人 Gary 的初代直播间，最初只是一个人在深夜打开摄像头，聊工作、聊失恋、聊租来的房子，却意外聚集起一群同样不擅长表达、却渴望被理解的观众。品牌化之后，平台保留了那份真实感，同时引入专业的制作标准：高清画质、稳定的推流链路、可回看的精品内容，以及对创作者长期成长的支持体系。</p>
+          <p>从内容结构看，平台将直播划分为「城市探索」「生活方式」「兴趣同好」「创作幕后」四条主干线，每条主线都有对应的专题企划与创作者矩阵。这种垂直领域的深耕，让用户在进入品牌官方网站时，能快速找到与自己同频的内容，而不是在浩如烟海的短视频里反复试错。</p>
+          <p>品牌坚持一个朴素的判断：真正的陪伴不来自精心设计的人设，而来自持续的、可被验证的真实。因此，平台对原创与正版有严格的要求，所有回放内容均经过创作者授权，画质以高清为标准，不追求夸张的标题和刺激性的封面。</p>
+        </div>
+        <div class="panel">
+          <h3>内容生态的三层结构：创作者、用户与品牌</h3>
+          <p>第一层是创作者。平台签约与合作的原创创作者超过 1200 位，他们中有程序员、厨师、健身教练、剪辑师、户外爱好者。平台提供从设备调试、脚本打磨到流量分发的全套支持，并设有「新人扶持计划」，让第一次开播的普通男生也能获得稳定的曝光。</p>
+          <p>第二层是用户。平台建立了一套以口碑为导向的评价机制，用户可以对直播内容进行长评与打分，评价结果会直接影响内容的推荐权重。这种用户至上的设计，让优质内容能够持续运营、被更多人看见。</p>
+          <p>第三层是品牌本身。作为行业领先的中文男性创作者直播平台，Gary直播官方网站承担着连接与守门的作用：既连接创作者与用户，也守住了原创、正版、高清与温暖的底线。我们相信，一个值得信赖的平台，应该让内容生态中的每一方都获得成长。</p>
+          <ul class="kw-list">
+            <li><b>原创与正版</b><span>所有回放内容均获创作者授权，平台提供版权登记辅助服务。</span></li>
+            <li><b>高清体验</b><span>支持 1080P 与 4K 直播推流，回放可下载保存，兼顾清晰度与流畅度。</span></li>
+            <li><b>社区氛围</b><span>弹幕与评论有明确的社区公约，禁止人身攻击与低俗内容。</span></li>
+            <li><b>持续运营</b><span>每季度推出专题企划与挑战赛，保持社区活跃与创作者成长。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S5 专题企划 -->
+  <section class="blk" id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="sec-tag">Special Project</div>
+          <h2>专题企划 · 中国男gary直播本季三大主线</h2>
+          <div class="sub">每季一个主题，持续运营半年，记录真实的成长与陪伴</div>
+        </div>
+      </div>
+      <div class="topic-grid">
+        <article class="topic">
+          <div class="topic-img">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Cdefs%3E%3ClinearGradient id='tp1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2312332c'/%3E%3Cstop offset='1' stop-color='%230e1c2a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='480' height='270' fill='url(%23tp1)'/%3E%3Crect x='40' y='170' width='30' height='70' fill='%232c5a4c'/%3E%3Crect x='86' y='140' width='26' height='100' fill='%233a7563'/%3E%3Crect x='128' y='186' width='34' height='54' fill='%23264d43'/%3E%3Ccircle cx='372' cy='88' r='40' fill='%2338e2b0' opacity='0.35'/%3E%3Cpath d='M0 232 H480' stroke='%237af5c8' stroke-width='2' opacity='0.4'/%3E%3C/svg%3E"
+                 width="480" height="270" alt="专题封面：夜跑城市剧集的绿色城市天际线">
+          </div>
+          <span class="status">更新中 · 第 12 期</span>
+          <h3>城市夜跑者</h3>
+          <p>跟着镜头穿过 12 座城市的夜晚，记录普通男性跑者的坚持与喘息。</p>
+          <ul>
+            <li>第 10 期：凌晨四点的菜市场跑者</li>
+            <li>第 11 期：程序员的下班拉伸课</li>
+            <li>第 12 期：跑完 10 公里聊三十岁</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <div class="topic-img">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%231a1622'/%3E%3Crect x='52' y='60' width='150' height='140' rx='10' fill='%232d2840' stroke='%239a86ff' stroke-width='2'/%3E%3Crect x='230' y='90' width='180' height='90' rx='10' fill='%23261f36' stroke='%237af5c8' stroke-width='2'/%3E%3Ccircle cx='128' cy='130' r='22' fill='%239a86ff' opacity='0.5'/%3E%3Crect x='250' y='118' width='120' height='8' rx='4' fill='%23c9bfff' opacity='0.6'/%3E%3Crect x='250' y='140' width='86' height='8' rx='4' fill='%23c9bfff' opacity='0.35'/%3E%3C/svg%3E"
+                 width="480" height="270" alt="专题封面：双人连麦对谈的紫色夜间构图">
+          </div>
+          <span class="status">更新中 · 第 8 期</span>
+          <h3>不敢说的疲惫</h3>
+          <p>一档不打灯的深夜连麦企划，邀请不同职业的男性聊聊压力与自洽。</p>
+          <ul>
+            <li>第 6 期：销售主管的周日焦虑</li>
+            <li>第 7 期：新手爸爸的凌晨三点</li>
+            <li>第 8 期：自由职业者的收入过山车</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <div class="topic-img">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%23201810'/%3E%3Crect x='60' y='150' width='120' height='80' rx='10' fill='%234a3a26'/%3E%3Ccircle cx='330' cy='110' r='52' fill='%23ffb86b' opacity='0.5'/%3E%3Crect x='220' y='180' width='200' height='10' rx='5' fill='%23ffe0b0' opacity='0.45'/%3E%3Crect x='220' y='204' width='140' height='10' rx='5' fill='%23ffe0b0' opacity='0.3'/%3E%3C/svg%3E"
+                 width="480" height="270" alt="专题封面：深夜厨房的暖橙色调与灶火">
+          </div>
+          <span class="status wait">筹备中 · 12 月上线</span>
+          <h3>一个人的深夜厨房</h3>
+          <p>面向独居男性的实用烹饪企划，十分钟出餐，食材成本全部公开。</p>
+          <ul>
+            <li>先导篇：厨房新手的 6 件必备工具</li>
+            <li>正片：一周不重样的快手晚餐</li>
+            <li>征集：你的拿手菜正在招募中</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S5 创作者矩阵（双列简介） -->
+  <section class="blk" id="authors">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="sec-tag">Creators</div>
+          <h2>创作者矩阵 · 中国男gary直播签约作者</h2>
+          <div class="sub">点击卡片可查看创作者档案，了解他们的内容方向与代表作</div>
+        </div>
+      </div>
+      <div class="author-grid">
+        <article class="author" data-author="Gary" tabindex="0">
+          <div class="av" style="background:linear-gradient(135deg,#38e2b0,#4b9dff)">G</div>
+          <div>
+            <h3>Gary <em>品牌主理人</em></h3>
+            <div class="field">城市探索 · 人物访谈</div>
+            <p>从一个人开播到建立内容生态，Gary 始终坚持不打灯、不背稿。他擅长把普通人的日常拍出呼吸感，代表企划《城市夜跑者》《不敢说的疲惫》，累计直播 900 余场。</p>
+            <div class="nums"><span>作品 <b>412</b></span><span>粉丝 <b>86.4万</b></span><span>口碑 <b>98%</b></span></div>
+          </div>
+        </article>
+        <article class="author" data-author="阿澈" tabindex="0">
+          <div class="av" style="background:linear-gradient(135deg,#7af5c8,#2f9e79)">澈</div>
+          <div>
+            <h3>阿澈 <em>生活观察</em></h3>
+            <div class="field">家居收纳 · 独居生活</div>
+            <p>一位在 42 平出租屋里认真生活的男生。他相信收纳不是洁癖，而是对生活秩序的重建，视频里常见的是打磨过的细节和真实的翻车现场。</p>
+            <div class="nums"><span>作品 <b>168</b></span><span>粉丝 <b>32.7万</b></span><span>口碑 <b>96%</b></span></div>
+          </div>
+        </article>
+        <article class="author" data-author="老周厨房" tabindex="0">
+          <div class="av" style="background:linear-gradient(135deg,#ffb86b,#e07a3c)">周</div>
+          <div>
+            <h3>老周厨房 <em>深夜食堂</em></h3>
+            <div class="field">美食烹饪 · 实用技巧</div>
+            <p>从酒店后厨转到直播间的主厨老周，主张「男人也该会给自己煮一碗好面」。他的直播一镜到底，不做摆盘表演，只讲火候、油温和时间。</p>
+            <div class="nums"><span>作品 <b>236</b></span><span>粉丝 <b>41.2万</b></span><span>口碑 <b>97%</b></span></div>
+          </div>
+        </article>
+        <article class="author" data-author="小陈" tabindex="0">
+          <div class="av" style="background:linear-gradient(135deg,#4b9dff,#2a5f9e)">陈</div>
+          <div>
+            <h3>剪片的小陈 <em>技术流</em></h3>
+            <div class="field">教程干货 · 创作幕后</div>
+            <p>自由剪辑师，专注手机与轻设备的影像表达。他的教程不藏私，会把工程文件和参数一并公开，被粉丝称为「最舍得分享的剪辑老师」。</p>
+            <div class="nums"><span>作品 <b>204</b></span><span>粉丝 <b>28.9万</b></span><span>口碑 <b>95%</b></span></div>
+          </div>
+        </article>
+        <article class="author" data-author="山野阿朗" tabindex="0">
+          <div class="av" style="background:linear-gradient(135deg,#a3e635,#4d8f2c)">朗</div>
+          <div>
+            <h3>山野阿朗 <em>户外向导</em></h3>
+            <div class="field">户外活动 · 健康运动</div>
+            <p>户外向导与越野跑爱好者，常年在山野与城市之间往返。他的内容强调安全与准备，装备清单、路线评估、体力分配都会逐项讲清楚。</p>
+            <div class="nums"><span>作品 <b>142</b></span><span>粉丝 <b>23.5万</b></span><span>口碑 <b>96%</b></span></div>
+          </div>
+        </article>
+        <article class="author" data-author="林间电台" tabindex="0">
+          <div class="av" style="background:linear-gradient(135deg,#c9bfff,#8d7bff)">林</div>
+          <div>
+            <h3>林间电台 <em>声音主播</em></h3>
+            <div class="field">情感故事 · 治愈影像</div>
+            <p>深夜声音主播，做过五年电台。他把直播间当作一间不打烊的客厅，读信、放歌、陪人度过失眠，节目从不剪辑，保留所有停顿。</p>
+            <div class="nums"><span>作品 <b>310</b></span><span>粉丝 <b>47.8万</b></span><span>口碑 <b>98%</b></span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 用户评价（双列短评） -->
+  <section class="blk" id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="sec-tag">Reviews</div>
+          <h2>用户口碑 · 他们这样评价中国男gary直播</h2>
+          <div class="sub">真实评价来自平台注册用户，页面展示已获授权</div>
+        </div>
+      </div>
+      <div class="cmt-grid">
+        <article class="cmt">
+          <div class="cmt-top"><span class="dot-av" style="background:#38e2b0">夜</span><span class="nm">夜行的猫</span><span class="tm">12-01</span></div>
+          <p>第一次看《城市夜跑者》是在加班回家的地铁上，看到第三期就哭了。别人都在讲成功学，这里在讲一个普通人怎样把十公里跑完。</p>
+          <div class="stars">★★★★★</div>
+        </article>
+        <article class="cmt">
+          <div class="cmt-top"><span class="dot-av" style="background:#4b9dff">铁</span><span class="nm">铁皮盒子</span><span class="tm">11-28</span></div>
+          <p>画质确实清楚，回放下载也方便，出差在高铁上二倍速补完了整季。唯一想提的是希望多一点编程和技术类的直播。</p>
+          <div class="stars">★★★★☆</div>
+        </article>
+        <article class="cmt">
+          <div class="cmt-top"><span class="dot-av" style="background:#7af5c8">小</span><span class="nm">小满不满</span><span class="tm">11-26</span></div>
+          <p>我老公每天晚上都要看老周厨房，现在家里的面越煮越好吃了，这个平台对中年男人是真的有点用。</p>
+          <div class="stars">★★★★★</div>
+        </article>
+        <article class="cmt">
+          <div class="cmt-top"><span class="dot-av" style="background:#ffb86b">阿</span><span class="nm">阿宽</span><span class="tm">11-24</span></div>
+          <p>作为创作者说两句：审核不算严苛但很规范，新人扶持那次真的给了首页推荐，播放从两位数直接到了五位数。</p>
+          <div class="stars">★★★★★</div>
+        </article>
+        <article class="cmt">
+          <div class="cmt-top"><span class="dot-av" style="background:#c9bfff">半</span><span class="nm">半盏茶</span><span class="tm">11-21</span></div>
+          <p>内容很好，但深夜场次对我这种早睡的人不太友好。希望能有更多中午时段的直播，或者把回放做得再短一点。</p>
+          <div class="stars">★★★☆☆</div>
+        </article>
+        <article class="cmt">
+          <div class="cmt-top"><span class="dot-av" style="background:#a3e635">山</span><span class="nm">山不转</span><span class="tm">11-19</span></div>
+          <p>跟着阿朗的装备清单买了背包，第一次走完 15 公里。平台里这种讲清楚准备过程的内容太少了，希望多来点。</p>
+          <div class="stars">★★★★★</div>
+        </article>
+        <article class="cmt">
+          <div class="cmt-top"><span class="dot-av" style="background:#ff8f8f">老</span><span class="nm">老李头</span><span class="tm">11-16</span></div>
+          <p>退休以后开始看直播，林间电台那档我几乎每期都听。小伙子们聊得很实在，不装，听着像邻居家的孩子。</p>
+          <div class="stars">★★★★★</div>
+        </article>
+        <article class="cmt">
+          <div class="cmt-top"><span class="dot-av" style="background:#38e2b0">剪</span><span class="nm">剪到手软</span><span class="tm">11-14</span></div>
+          <p>小陈的教程是真的不藏私，跟着做完了第一个短片，投稿以后还收到了官方的点评建议，这个服务有点东西。</p>
+          <div class="stars">★★★★★</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S4 品牌故事 时间线 -->
+  <section class="blk" id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="sec-tag">Brand Story</div>
+          <h2>品牌故事 · 一间直播间长成的内容生态</h2>
+          <div class="sub">深耕七年，持续运营，把真实变成可以陪伴的力量</div>
+        </div>
+      </div>
+      <div class="two-col">
+        <div class="panel">
+          <div class="timeline">
+            <div class="tl-item">
+              <div class="yr">2019</div>
+              <h3>一间 12 平的出租屋，第一场直播</h3>
+              <p>Gary 用一台二手相机开播，观众只有 3 个人。那场聊的是「毕业三年，我还在合租」，录像至今仍保存在官网的档案区。</p>
+            </div>
+            <div class="tl-item">
+              <div class="yr">2021</div>
+              <h3>从个人直播到品牌平台</h3>
+              <p>团队开始系统化运营，签约第一批原创创作者，确立「原创、高清、温暖」的内容标准，并上线回放与专题功能。</p>
+            </div>
+            <div class="tl-item">
+              <div class="yr">2023</div>
+              <h3>社区公约与口碑机制上线</h3>
+              <p>推出用户评价体系与社区公约，将口碑权重引入推荐算法。同年发起首届创作者挑战赛，参赛作品超过 2000 件。</p>
+            </div>
+            <div class="tl-item">
+              <div class="yr">2026</div>
+              <h3>四条内容主干线成型</h3>
+              <p>城市探索、生活方式、兴趣同好、创作幕后四条主干线稳定更新，平台注册用户突破 286 万，成为中文男性创作者的重要阵地。</p>
+            </div>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>我们相信的三件事</h3>
+          <p><b style="color:var(--ink)">真实比完美更有力量。</b>不打灯、不背稿、不修饰停顿，是平台对内容的底线要求。观众能分辨出什么是表演，什么是生活。</p>
+          <p><b style="color:var(--ink)">成长需要被看见。</b>新人扶持计划每季度开放报名，通过审核的创作者可获得首页推荐与设备支援，让第一场直播不再孤单。</p>
+          <p><b style="color:var(--ink)">陪伴是长期主义。</b>平台的专题企划以半年为单位持续运营，不做一次性热点。我们更愿意和一个创作者一起走三年，而不是火三天。</p>
+          <p>作为品牌官方网站，我们承担社会责任：所有内容均经过版权核验，未成年人保护机制常态化运行，社区举报通道 24 小时响应。这些工作不会出现在标题里，但它们是内容生态能够持续运营的基础。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 企业动态 + 合作品牌 -->
+  <section class="blk" id="updates">
+    <div class="wrap">
+      <div class="two-col">
+        <div class="panel">
+          <div class="sec-head" style="margin-bottom:16px">
+            <div>
+              <div class="sec-tag">News</div>
+              <h2 style="font-size:22px">企业动态 · 官方发布</h2>
+            </div>
+          </div>
+          <ul class="news">
+            <li><span class="date">12-01</span><a href="#videos">「城市夜跑者」第 12 期上线，支持 4K 高清回放下载</a><span class="tag">新片</span></li>
+            <li><span class="date">11-27</span><a href="#topics">冬季创作者挑战赛报名开启，主题为「一个人的冬天」</a><span class="tag alt">报名</span></li>
+            <li><span class="date">11-20</span><a href="#authors">平台新增 18 位签约创作者，覆盖户外与手作领域</a><span class="tag">社区</span></li>
+            <li><span class="date">11-12</span><a href="#faq">回放下载功能升级，支持批量选择与断点续传</a><span class="tag alt">产品</span></li>
+            <li><span class="date">11-05</span><a href="#story">社区公约 2.0 版本发布，明确弹幕与评论规范</a><span class="tag">官方</span></li>
+          </ul>
+        </div>
+        <div class="panel">
+          <div class="sec-head" style="margin-bottom:16px">
+            <div>
+              <div class="sec-tag">Partners</div>
+              <h2 style="font-size:22px">合作品牌 · 伙伴网络</h2>
+            </div>
+          </div>
+          <div class="partners">
+            <div class="partner"><span class="pico" style="background:linear-gradient(135deg,#38e2b0,#25b98f)">映</span><span><span class="pn">映界影像</span><br><span class="pd">设备与技术支持</span></span></div>
+            <div class="partner"><span class="pico" style="background:linear-gradient(135deg,#4b9dff,#2a5f9e)">山</span><span><span class="pn">山野装备</span><br><span class="pd">户外内容共创</span></span></div>
+            <div class="partner"><span class="pico" style="background:linear-gradient(135deg,#ffb86b,#e07a3c)">灶</span><span><span class="pn">灶台计划</span><br><span class="pd">美食企划联合出品</span></span></div>
+            <div class="partner"><span class="pico" style="background:linear-gradient(135deg,#c9bfff,#8d7bff)">声</span><span><span class="pn">声场音频</span><br><span class="pd">声音栏目合作</span></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 FAQ -->
+  <section class="blk" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="sec-tag">Help</div>
+          <h2>帮助中心 · 关于中国男gary直播的常见问题</h2>
+          <div class="sub">点击问题展开答案，仍有疑问可通过投稿入口联系我们</div>
+        </div>
+      </div>
+      <div class="faq-wrap">
+        <details class="faq">
+          <summary>平台是官方网站吗？如何确认账号真实身份？</summary>
+          <p>是的，本页为 Gary直播品牌官方网站。官方账号均带有品牌标识与认证标记，可在作者页面查看认证信息，请勿相信任何非官方渠道的收费推广。</p>
+        </details>
+        <details class="faq">
+          <summary>直播内容是否支持回放与下载？</summary>
+          <p>绝大多数直播在结束后 24 小时内生成高清回放，支持在线观看与登录后下载。涉及版权或隐私保护的内容将关闭下载功能，具体以节目页说明为准。</p>
+        </details>
+        <details class="faq">
+          <summary>我想成为创作者，应该怎么投稿？</summary>
+          <p>点击页面中的「投稿 / 报名挑战赛」按钮，填写昵称、擅长领域与代表作链接，审核周期一般为 7 个工作日。通过后会有运营同学联系你完成设备与内容方向的沟通。</p>
+        </details>
+        <details class="faq">
+          <summary>新人扶持计划的具体权益有哪些？</summary>
+          <p>包含首页新人专区推荐位、为期一个月的流量扶持、基础设备借用资格，以及一次与资深创作者的一对一内容复盘。每季度开放一次，名额有限。</p>
+        </details>
+        <details class="faq">
+          <summary>平台对评论与弹幕有什么管理规范？</summary>
+          <p>依据社区公约 2.0，禁止人身攻击、地域歧视、低俗内容与未经许可的广告。违规内容会被折叠或删除，严重违规账号将被限制发言。</p>
+        </details>
+        <details class="faq">
+          <summary>如何举办或参与比赛与投票活动？</summary>
+          <p>平台每季度举办一次主题挑战赛，报名入口在专题页面置顶展示。部分企划设置观众投票环节，投票结果会作为最终评审的参考之一。</p>
+        </details>
+        <details class="faq">
+          <summary>内容版权归谁所有？可以二次转载吗？</summary>
+          <p>原创内容版权归创作者所有，平台获得授权进行展示与分发。任何个人或机构如需转载，请通过投稿入口提交申请并注明出处，未经授权不得商用。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 投稿 CTA -->
+  <section class="blk" id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把你的生活现场，交给中国男gary直播</h2>
+          <p>不论你是刚拿起相机的男生，还是已经在内容行业深耕多年的创作者，这里都有一间属于你的直播间。官方投稿通道全年开放，创作灵感、剪辑思路与标题建议可在后台获取。</p>
+        </div>
+        <div class="btn-col">
+          <button class="btn btn-main" data-open="submitModal">立即投稿 / 报名</button>
+          <button class="btn btn-ghost" data-open="shareModal">分享官方网站</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- S8 页脚 -->
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top">
+          <span class="logo-mark">G</span>
+          <span class="logo-txt">Gary直播<small>GUANFANG · LIVE</small></span>
+        </a>
+        <p>中国男gary直播官方网站 | 版权所有 | 持续运营中。我们深耕中文男性创作者直播的垂直领域，以原创、高清、专业的内容标准，搭建值得信赖的视频品牌平台。</p>
+        <div class="soc"><span>关于我们</span><span>品牌故事</span><span>社区公约</span><span>联系合作</span></div>
+      </div>
+      <div class="foot-col">
+        <h4>精品内容</h4>
+        <ul>
+          <li><a href="#videos">本周焦点</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#authors">创作者矩阵</a></li>
+          <li><a href="#reviews">用户口碑</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>企业信息</h4>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#updates">企业动态</a></li>
+          <li><a href="#updates">合作品牌</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>参与社区</h4>
+        <ul>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#join">报名挑战赛</a></li>
+          <li><a href="#topics">创作灵感</a></li>
+          <li><a href="#faq">账号认证</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2019–2026 Gary直播 品牌官方网站 · 内容均为原创或已获授权</span>
+      <span>增值电信业务经营许可证：示例编号 · 网络文化经营许可证：示例编号 · 持续运营中</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="投稿报名">
+    <h3>投稿 / 报名挑战赛 <button data-close aria-label="关闭">✕</button></h3>
+    <p style="font-size:13px;color:var(--ink-2)">提交后 7 个工作日内会有运营同学与你联系，请填写可用的联系方式。</p>
+    <label for="fName">昵称</label>
+    <input id="fName" type="text" placeholder="例如：夜跑的小张">
+    <label for="fField">擅长领域</label>
+    <select id="fField">
+      <option>城市探索</option>
+      <option>生活方式</option>
+      <option>兴趣同好</option>
+      <option>创作幕后</option>
+      <option>美食烹饪</option>
+      <option>户外活动</option>
+    </select>
+    <label for="fLink">代表作链接或简述</label>
+    <textarea id="fLink" placeholder="简单描述你的内容方向和最满意的一条作品"></textarea>
+    <button class="btn btn-main submit" id="submitForm">提交报名</button>
+  </div>
+</div>
+
+<!-- 分享弹窗 -->
+<div class="modal-mask" id="shareModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="分享">
+    <h3>分享中国男gary直播官方网站 <button data-close aria-label="关闭">✕</button></h3>
+    <p style="font-size:13px;color:var(--ink-2);margin-bottom:14px">把这篇品牌首页分享给同样喜欢真实直播的朋友。</p>
+    <div class="share-row">
+      <button data-copy>复制页面链接</button>
+      <button>分享到微博</button>
+      <button>分享到微信</button>
+      <button>分享到 QQ</button>
+    </div>
+    <p style="font-size:12px;color:var(--ink-3);margin-top:12px">提示：复制链接后可粘贴到任意聊天窗口。</p>
+  </div>
+</div>
+
+<!-- 作者弹窗 -->
+<div class="modal-mask" id="authorModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="创作者档案">
+    <h3><span id="amName">创作者档案</span> <button data-close aria-label="关闭">✕</button></h3>
+    <div id="amBody" style="font-size:13.5px;color:var(--ink-2);line-height:1.85"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var mobileNav = document.getElementById('mobileNav');
+  burger.addEventListener('click', function(){
+    var open = mobileNav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mobileNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mobileNav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* ---------- 搜索反馈 ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var searchTip = document.getElementById('searchTip');
+  var keywords = [
+    {t:'城市夜跑者', d:'专题 · 12 期持续更新'},
+    {t:'不敢说的疲惫', d:'深夜连麦 · 8 期'},
+    {t:'老周厨房', d:'创作者 · 美食烹饪'},
+    {t:'剪辑攻略', d:'教程干货 · 手机剪辑'},
+    {t:'冬季挑战赛', d:'比赛 · 报名中'},
+    {t:'一个人的深夜厨房', d:'专题 · 12月上线'},
+    {t:'山野阿朗', d:'创作者 · 户外活动'}
+  ];
+  searchInput.addEventListener('input', function(){
+    var v = this.value.trim();
+    if(!v){
+      searchTip.classList.remove('on');
+      searchTip.innerHTML = '';
+      return;
+    }
+    var hits = keywords.filter(function(k){
+      return k.t.indexOf(v) > -1 || k.d.indexOf(v) > -1;
+    });
+    if(hits.length){
+      searchTip.innerHTML = '找到 ' + hits.length + ' 条相关内容：' +
+        hits.slice(0,3).map(function(h){
+          return '<div style="padding:3px 0"><em>' + h.t.replace(v,'<em>'+v+'</em>') + '</em> · ' + h.d + '</div>';
+        }).join('');
+    }else{
+      searchTip.innerHTML = '未找到「<em>' + v.replace(/</g,'&lt;') + '</em>」相关内容，试试「夜跑」「厨房」「挑战赛」。';
+    }
+    searchTip.classList.add('on');
+  });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.search-box')) searchTip.classList.remove('on');
+  });
+
+  /* ---------- 点赞 / 收藏切换 ---------- */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var num = parseFloat(b.textContent);
+      if(btn.classList.toggle('on')){
+        b.textContent = (num + 0.1).toFixed(1) + '万';
+        showToast('已点赞，感谢你的支持');
+      }else{
+        b.textContent = num.toFixed(1) + '万';
+        showToast('已取消点赞');
+      }
+    });
+  });
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.firstChild.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('on'); }, 1900);
+  }
+
+  /* ---------- 弹窗系统 ---------- */
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(m) m.classList.add('on');
+  }
+  function closeModal(m){ m.classList.remove('on'); }
+  document.querySelectorAll('[data-open]').forEach(function(b){
+    b.addEventListener('click', function(){ openModal(b.getAttribute('data-open')); });
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask) closeModal(mask);
+    });
+  });
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', function(){
+      var m = b.closest('.modal-mask');
+      if(m) closeModal(m);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.on').forEach(closeModal);
+    }
+  });
+
+  /* ---------- 分享 / 复制链接 ---------- */
+  document.querySelectorAll('[data-share]').forEach(function(b){
+    b.addEventListener('click', function(){ openModal('shareModal'); });
+  });
+  document.querySelectorAll('.share-row button').forEach(function(b){
+    b.addEventListener('click', function(){
+      if(b.hasAttribute('data-copy')){
+        var link = window.location.href;
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(link).then(function(){
+            showToast('链接已复制到剪贴板');
+          }).catch(function(){
+            showToast('复制失败，请手动选择地址栏链接');
+          });
+        }else{
+          showToast('当前环境不支持自动复制');
+        }
+      }else{
+        showToast('已生成分享卡片，可前往对应平台粘贴');
+      }
+    });
+  });
+
+  /* ---------- 投稿表单 ---------- */
+  var submitForm = document.getElementById('submitForm');
+  submitForm.addEventListener('click', function(){
+    var name = document.getElementById('fName');
+    var link = document.getElementById('fLink');
+    if(!name.value.trim()){
+      showToast('请先填写昵称');
+      name.focus();
+      return;
+    }
+    if(!link.value.trim()){
+      showToast('请简述你的内容方向');
+      link.focus();
+      return;
+    }
+    closeModal(document.getElementById('submitModal'));
+    showToast('报名已提交，7 个工作日内联系你');
+    name.value = '';
+    link.value = '';
+  });
+
+  /* ---------- 作者弹窗 ---------- */
+  var authorInfo = {
+    'Gary': 'Gary，品牌主理人，城市探索与人物访谈方向。七年直播经验，累计直播 900 余场，代表作《城市夜跑者》《不敢说的疲惫》。内容理念：不打灯、不背稿，保留所有真实的停顿。',
+    '阿澈': '阿澈，生活观察类创作者，专注独居生活与家居收纳。相信秩序感能修复情绪，视频中常出现真实的翻车现场，代表作《一个人住的第 5 年》系列。',
+    '老周厨房': '老周，前酒店后厨主厨，现为美食烹饪创作者。主张男生也要会给自己煮一碗好面，直播一镜到底，只讲火候与时间，代表企划《一个人的深夜厨房》。',
+    '小陈': '剪片的小陈，自由剪辑师，专注手机与轻设备影像表达。教程不藏私，工程文件与参数公开，代表作《手机也能剪出电影感》系列。',
+    '山野阿朗': '山野阿朗，户外向导与越野跑爱好者。内容强调安全与准备，装备清单、路线评估、体力分配逐项讲清，代表作《周末山野计划》。',
+    '林间电台': '林间电台，深夜声音主播，五年电台经历。把直播间当作不打烊的客厅，读信、放歌、陪伴失眠者，节目从不剪辑，保留所有停顿。'
+  };
+  document.querySelectorAll('.author').forEach(function(card){
+    function openAuthor(){
+      var key = card.getAttribute('data-author');
+      document.getElementById('amName').textContent = key + ' · 创作者档案';
+      document.getElementById('amBody').innerHTML =
+        '<p>' + (authorInfo[key] || '该创作者的档案正在整理中。') + '</p>' +
+        '<p style="margin-top:10px;color:var(--ink-3);font-size:12.5px">擅长领域：' +
+        (card.querySelector('.field') ? card.querySelector('.field').textContent : '多元内容') +
+        '</p>' +
+        '<button class="btn btn-main submit" style="margin-top:16px" data-follow>关注该创作者</button>';
+      var f = document.querySelector('[data-follow]');
+      if(f){
+        f.addEventListener('click', function(){
+          showToast('已关注 ' + key);
+          closeModal(document.getElementById('authorModal'));
+        });
+      }
+      openModal('authorModal');
+    }
+    card.addEventListener('click', openAuthor);
+    card.addEventListener('keydown', function(e){
+      if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); openAuthor(); }
+    });
+  });
+
+  /* ---------- 数字滚动 ---------- */
+  var counted = false;
+  function runCount(){
+    if(counted) return;
+    counted = true;
+    document.querySelectorAll('[data-count]').forEach(function(el){
+      var target = parseInt(el.getAttribute('data-count'), 10);
+      var cur = 0;
+      var step = Math.max(1, Math.ceil(target / 40));
+      var timer = setInterval(function(){
+        cur += step;
+        if(cur >= target){ cur = target; clearInterval(timer); }
+        el.textContent = cur;
+      }, 28);
+    });
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('on'); } else { toTop.classList.remove('on'); }
+    if(window.scrollY > 120) runCount();
+  }, { passive: true });
+
+  /* ---------- 公告条轮播 ---------- */
+  var notices = [
+    '<b>12月新企划上线</b>：「城市夜跑者」系列直播 12 月 3 日起每周四 21:00 开播 · 创作者冬季挑战赛报名通道开启 · 新增 4K 高清回放下载功能',
+    '<b>官方发布</b>：冬季创作者挑战赛主题为「一个人的冬天」，12 月 10 日截止报名 · 新人扶持计划同步开放 30 个名额',
+    '<b>产品更新</b>：回放下载支持断点续传 · 创作者后台新增标题建议与封面预览 · 社区公约 2.0 已生效'
+  ];
+  var nIdx = 0;
+  var track = document.getElementById('noticeTrack');
+  var dots = document.querySelectorAll('.notice-dots i');
+  setInterval(function(){
+    nIdx = (nIdx + 1) % notices.length;
+    track.innerHTML = notices[nIdx];
+    dots.forEach(function(d, i){ d.classList.toggle('on', i === nIdx); });
+  }, 5200);
+})();
+</script>
+</body>
+  </html>
